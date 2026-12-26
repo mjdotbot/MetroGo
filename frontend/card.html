@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My card · MetroGo</title>
+  <meta name="theme-color" content="#24123a">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <div class="stage"><div class="wrap narrow">
+      <h1>My card</h1>
+      <section id="no-card" class="panel" hidden>
+        <p>You don't have a metro card yet. It's free, and every ride you pay for with it is discounted.</p>
+        <button id="issue">Get my card</button>
+      </section>
+      <section id="has-card" hidden>
+        <div id="metro-card" class="metro-card"></div>
+        <form id="topup" class="panel">
+          <label for="amount">Add money (₹)</label>
+          <input id="amount" type="number" inputmode="numeric" min="1" max="2000" step="1" required>
+          <div class="quick">
+            <button type="button" class="quiet" data-amount="100">₹100</button>
+            <button type="button" class="quiet" data-amount="200">₹200</button>
+            <button type="button" class="quiet" data-amount="500">₹500</button>
+          </div>
+          <button>Top up</button>
+        </form>
+      </section>
+      <p id="message" class="message" role="alert"></p>
+    </div></div>
+  </main>
+  <footer>Student project. Payments are simulated and tickets aren't valid for travel.</footer>
+  <script src="js/shared.js"></script>
+  <script src="js/card.js"></script>
+</body>
+</html>

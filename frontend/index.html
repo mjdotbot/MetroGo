@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a ticket · MetroGo</title>
+  <meta name="theme-color" content="#24123a">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <div class="stage">
+      <div class="wrap booking">
+        <div class="book-side">
+          <h1>Where to?</h1>
+          <form id="booking" class="panel">
+            <div class="stations">
+              <div class="stop-field">
+                <label for="from">From</label>
+                <select id="from" required></select>
+              </div>
+              <button type="button" id="swap" class="quiet">Swap stations</button>
+              <div class="stop-field">
+                <label for="to">To</label>
+                <select id="to" required></select>
+              </div>
+            </div>
+            <fieldset>
+              <legend>Pay with</legend>
+              <div class="pay">
+                <label class="choice">
+                  <input type="radio" name="pay" value="cash" checked>
+                  <b>Cash</b> <small>Full fare</small>
+                  <span id="cash-price" class="price"></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="pay" value="card" disabled>
+                  <b>Metro card</b> <small id="card-note"></small>
+                  <span id="card-price" class="price"></span>
+                </label>
+              </div>
+            </fieldset>
+            <p id="card-offer" class="note"></p>
+            <p id="trip" class="note" aria-live="polite"></p>
+            <p id="message" class="message" role="alert"></p>
+            <button id="book" disabled>Book ticket</button>
+          </form>
+          <section id="ticket" tabindex="-1" aria-label="Your ticket" hidden>
+            <p class="booked">Ticket booked. Have a good ride!</p>
+            <div id="ticket-paper"></div>
+            <button id="again" class="light">Book another ticket</button>
+          </section>
+        </div>
+        <div class="map-side">
+          <div id="map" class="map"></div>
+          <p class="map-help">Tap the map to choose where you start, then where you're going.</p>
+        </div>
+      </div>
+    </div>
+    <section id="route-section" class="wrap" aria-labelledby="route-title" hidden>
+      <h2 id="route-title">Your route</h2>
+      <ol id="route" class="route"></ol>
+    </section>
+  </main>
+  <footer>Student project. Payments are simulated and tickets aren't valid for travel.</footer>
+  <script src="js/shared.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/book.js"></script>
+</body>
+</html>

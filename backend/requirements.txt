@@ -1,0 +1,8 @@
+Flask>=3.1,<4
+SQLAlchemy>=2.0,<3
+python-dotenv>=1.0,<2
+# The next two are only used if you switch to MySQL (see README)
+PyMySQL>=1.1,<2
+cryptography>=43
+# Only used to run the tests
+pytest>=8

@@ -1,0 +1,24 @@
+{
+  "interchange": "District Court",
+  "lines": [
+    {
+      "id": "purple",
+      "name": "Purple Line",
+      "stations": [
+        "PCMC Bhavan", "Sant Tukaram Nagar", "Nashik Phata", "Kasarwadi",
+        "Phugewadi", "Dapodi", "Bopodi", "Khadki", "Shivaji Nagar",
+        "District Court", "Kasba Peth", "Mandai", "Swargate"
+      ]
+    },
+    {
+      "id": "aqua",
+      "name": "Aqua Line",
+      "stations": [
+        "Vanaz", "Anand Nagar", "Paud Phata", "SNDT College", "Garware College",
+        "Deccan Gymkhana", "Chhatrapati Sambhaji Udyan", "PMC Bhavan",
+        "District Court", "Mangalwar Peth", "Pune Railway Station",
+        "Ruby Hall Clinic", "Bund Garden", "Yerwada", "Kalyani Nagar", "Ramwadi"
+      ]
+    }
+  ]
+}
