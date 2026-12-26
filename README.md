@@ -33,36 +33,68 @@ Non-Card Holders: No discount
 
 ## 🔧 Installation & Setup
 
-### 1️⃣ **Clone the Repository**
-```bash
-git clone https://github.com/mjdotbot/metro-ticketing-system.git
-cd pune-metro
+You need [Python](https://www.python.org/downloads/) 3.10 or newer.
+
+### 1️⃣ Clone the Repository
+
 ```
+git clone https://github.com/mjdotbot/MetroGo.git
+cd MetroGo
+```
+
 ### 2️⃣ Install Dependencies
-Make sure you have Python installed. Then, install the required libraries:  
-```bash
-pip install -r requirements.txt
+
+**Windows**
+
 ```
+python -m venv .venv
+.venv\Scripts\python -m pip install -r backend/requirements.txt
+```
+
+**Mac or Linux**
+
+```
+python3 -m venv .venv
+.venv/bin/python -m pip install -r backend/requirements.txt
+```
+
 ### 3️⃣ Set Up the Database
-Run **`tables.sql`** and **`stations.sql`** to create database and tables
+
+There's nothing to set up. MetroGo creates its own SQLite database the first time it starts.
+
+To use MySQL instead, create an empty database, copy `backend/.env.example` to `backend/.env`, and set `DATABASE_URL` in it. The tables are created for you.
 
 ## 🚀 Running the Application
 
 ### 1. Start the Flask App
-```bash
-python app.py
+
+**Windows**
+
 ```
+.venv\Scripts\python backend/app.py
+```
+
+**Mac or Linux**
+
+```
+.venv/bin/python backend/app.py
+```
+
+The first run prints the admin email and password in the terminal. Save them, because they're shown only once.
 
 ### 2. Open in Browser
-```
-http://127.0.0.1:5000/
-```
+
+http://127.0.0.1:5000
 
 ## 🖥 Pages in the App
-| Page                | URL                  | Description |
-|---------------------|---------------------|-------------|
-| **Home**           | `/`                 | Landing page |
-| **Issue Card**     | `/issue_card`       | Issue a new metro card |
-| **View Users**     | `/view_users`       | Show all users who have issued a metro card |
-| **Book Ticket**    | `/book_ticket`      | Select stations, calculate fare, and book a ride |
-| **Ride History**   | `/ride_history`     | View past rides of metro card users |
+
+| Page | URL | Description |
+|---|---|---|
+| Book a Ticket | `/` | Choose stations on the live metro map, see the route and fare, and book |
+| Sign Up | `/signup.html` | Create a General or Student account |
+| Log In | `/login.html` | Log in as a user or the admin |
+| My Card | `/card.html` | Get a metro card, check the balance and top it up |
+| My Rides | `/history.html` | See your past rides as tickets |
+| Admin | `/admin.html` | See users, cards, tickets and total fares, and delete users (admin only) |
+
+To try the 25% student discount, sign up as a Student with `student1@example.edu`.
